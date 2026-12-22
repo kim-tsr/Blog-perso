@@ -107,16 +107,6 @@ export const TIMELINE: TimelinePhase[] = [
         ],
       },
       {
-        title: 'EPICORP : une entreprise fictive de CTF, avec une vraie infrastructure',
-        text: "Projet de groupe : nous avons simulé une entreprise qui organise des CTF et tout décrit en code pour lui donner une vraie infrastructure sur un serveur Proxmox. Réseau sans entrée depuis Internet (Tailscale et NetBird), pare-feux en haute disponibilité, SSO Authentik, coffre Vault, PKI interne, bastion et cluster K3S en GitOps. Par-dessus, une plateforme CTF dont les challenges tournent dans des boxes sécurisées et indépendantes, avec un tunnel WireGuard par joueur et un vrai isolement entre boxes et réseau.",
-        tags: ['Proxmox', 'Authentik', 'Vault', 'K3S', 'Argo CD', 'WireGuard'],
-        links: [
-          { label: 'Lire le retour d\u2019expérience', href: '/projets/epicorp' },
-          { label: 'Infrastructure', href: 'https://github.com/kim-tsr/epicorp-infrastructure', external: true },
-          { label: 'Plateforme CTF', href: 'https://github.com/kim-tsr/epicorp-ctfd', external: true },
-        ],
-      },
-      {
         title: 'Classifieur de prompts malveillants',
         text: "Un modèle qui détecte les prompts dangereux (injection, jailbreak, détournement, exfiltration) avant qu'ils n'atteignent un LLM : mmBERT-base fine-tuné sur 1,1 million de prompts, 0,96 de macro-F1, publié sur Hugging Face. Mon retour d'expérience raconte la v1, un faux résultat à 0,2 de F1 et le bug derrière, puis le passage à l'échelle.",
         tags: ['Python', 'Transformers', 'Hugging Face', 'Sécurité des LLM'],
@@ -136,6 +126,16 @@ export const TIMELINE: TimelinePhase[] = [
         text: "Compromission complète du lab Active Directory GOAD Light (Orange Cyberdefense), déployé sur mon serveur dédié : d'aucun compte jusqu'à Enterprise Admin sur toute la forêt. J'en ai fait un write-up pédagogique qui décortique, schémas à l'appui, chaque protocole en jeu — résolution de noms et empoisonnement LLMNR, NTLM, Kerberos, relations d'approbation. C'est la première entrée de ma section Pentest, consacrée aux box et aux CTF.",
         tags: ['Active Directory', 'Kerberos', 'NTLM', 'Responder', 'BloodHound'],
         links: [{ label: 'Lire le write-up', href: '/pentest/goad-light' }],
+      },
+      {
+        title: 'EPICORP : une entreprise fictive de CTF, avec une vraie infrastructure',
+        text: "Projet de groupe : nous avons simulé une entreprise qui organise des CTF et tout décrit en code pour lui donner une vraie infrastructure sur un serveur Proxmox. Réseau sans entrée depuis Internet (Tailscale et NetBird), pare-feux en haute disponibilité, SSO Authentik, coffre Vault, PKI interne, bastion et cluster K3S en GitOps. Par-dessus, une plateforme CTF dont les challenges tournent dans des boxes sécurisées et indépendantes, avec un tunnel WireGuard par joueur et un vrai isolement entre boxes et réseau.",
+        tags: ['Proxmox', 'Authentik', 'Vault', 'K3S', 'Argo CD', 'WireGuard'],
+        links: [
+          { label: 'Lire le retour d\u2019expérience', href: '/projets/epicorp' },
+          { label: 'Infrastructure', href: 'https://github.com/kim-tsr/epicorp-infrastructure', external: true },
+          { label: 'Plateforme CTF', href: 'https://github.com/kim-tsr/epicorp-ctfd', external: true },
+        ],
       },
     ],
   },
