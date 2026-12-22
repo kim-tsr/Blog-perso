@@ -33,6 +33,13 @@ export const PROJECTS: Project[] = [
     tech: ['Proxmox', 'OpenTofu', 'Ansible', 'OPNsense', 'Talos', 'Cluster API', 'ArgoCD', 'Cilium', 'Kyverno', 'SOPS', 'NetBird', 'Authentik', 'CTFd', 'Next.js'],
   },
   {
+    id: 'epicorp',
+    title: 'EPICORP : une entreprise fictive de CTF, avec une vraie infrastructure',
+    slug: 'epicorp',
+    description: "Projet de groupe : nous avons simulé une entreprise qui organise des CTF et tout décrit en code pour lui donner une vraie infrastructure sur un serveur Proxmox : réseau sans entrée depuis Internet (Tailscale et NetBird), pare-feux OPNsense en haute disponibilité, SSO Authentik, coffre Vault, PKI interne, bastion, cluster K3S en GitOps. Par-dessus, une plateforme CTF dont les challenges tournent dans des boxes sécurisées et indépendantes, avec un tunnel WireGuard par joueur et un isolement entre boxes et réseau.",
+    tech: ['Proxmox', 'Terraform', 'Ansible', 'OPNsense', 'Tailscale', 'NetBird', 'Authentik', 'Vault', 'step-ca', 'K3S', 'Argo CD', 'CTFd', 'WireGuard', 'gVisor'],
+  },
+  {
     id: 'infra-multi-sites',
     title: "Infrastructure d'entreprise multi-sites",
     description: "Conception d'une infrastructure complète : un datacenter avec 3 contrôleurs de domaine, un cluster Kubernetes et un bastion, un siège avec sa flotte de postes, et 3 agences. Les sites sont reliés en VPN hub-and-spoke, et les accès distants sont authentifiés par LDAP.",

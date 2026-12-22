@@ -11,10 +11,10 @@ npm run lint     # ESLint
 Lire `node_modules/next/dist/docs/` avant de coder (Next 16, breaking changes, cf. AGENTS.md).
 
 ## Routes
-`/` accueil · `/projets` · `/technos` · `/a-propos` · `/contact`
+`/` accueil (timeline) · `/projets` (+ `/projets/[slug]` : kort, penetrate-and-destroy, epicorp, classifieur-prompts) · `/pentest` (+ `/pentest/goad-light`) · `/technos` · `/a-propos` · `/contact`
 
 ## Contenu
-- Projets : `lib/projects.ts` · Technos : `lib/technos.ts` · Coordonnées et méta : `lib/site.ts`
+- Projets : `lib/projects.ts` (fiches détaillées : `lib/kort.ts`, `lib/pad.ts`, `lib/epicorp.ts`, `lib/classifier.ts`) · Write-ups : `lib/pentest.ts` · Timeline : `lib/timeline.ts` (données chronologiques, affichage inversé) · Technos : `lib/technos.ts` · Coordonnées et méta : `lib/site.ts`
 - CV : `public/CV_Kim_Tessier.pdf`
 
 ## Design

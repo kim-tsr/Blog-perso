@@ -4,17 +4,20 @@ import ProjectDetail from '@/components/ProjectDetail'
 import KortOverview from '@/components/KortOverview'
 import ClassifierOverview from '@/components/ClassifierOverview'
 import PadOverview from '@/components/PadOverview'
+import EpicorpOverview from '@/components/EpicorpOverview'
 import Footer from '@/components/Footer'
 import { PROJECTS } from '@/lib/projects'
 import { KORT } from '@/lib/kort'
 import { CLASSIFIER } from '@/lib/classifier'
 import { PAD } from '@/lib/pad'
+import { EPICORP } from '@/lib/epicorp'
 
 export const dynamicParams = false
 
 const DETAILS = {
   kort: { story: KORT, overview: { label: 'Architecture', node: <KortOverview /> } },
   'penetrate-and-destroy': { story: PAD, overview: { label: 'Vue d\u2019ensemble', node: <PadOverview /> } },
+  epicorp: { story: EPICORP, overview: { label: 'Vue d\u2019ensemble', node: <EpicorpOverview /> } },
   'classifieur-prompts': { story: CLASSIFIER, overview: { label: 'Résultats', node: <ClassifierOverview /> } },
 } as const
 

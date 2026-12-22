@@ -3,13 +3,13 @@ import Link from 'next/link'
 import type { Project } from '@/lib/projects'
 
 const AREA: Record<string, string> = {
-  kort: 'a-kort', 'pipeline-slsa': 'a-slsa', 'penetrate-and-destroy': 'a-pad', 'infra-multi-sites': 'a-infra', audits: 'a-audit',
+  kort: 'a-kort', 'pipeline-slsa': 'a-slsa', 'penetrate-and-destroy': 'a-pad', epicorp: 'a-pad', 'infra-multi-sites': 'a-infra', audits: 'a-audit',
   'classifieur-prompts': 'a-clf', 'recherche-offensive': 'a-off', 'detection-intrusion': 'a-ids',
   'clone-twitter': 'a-tw', pcbwalker: 'a-pcb',
 }
 
 function Cell({ p, i }: { p: Project; i: number }) {
-  const big = p.id === 'kort' || p.id === 'pipeline-slsa' || p.id === 'penetrate-and-destroy'
+  const big = p.id === 'kort' || p.id === 'pipeline-slsa' || p.id === 'penetrate-and-destroy' || p.id === 'epicorp'
   const shown = big ? p.tech : p.tech.slice(0, 4)
   const to = p.href ?? (p.slug ? `/projets/${p.slug}` : null)
   const body = (
